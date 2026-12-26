@@ -3,7 +3,7 @@
 
 package:
   name: r-jskm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 152d85cf2b51040639946f362c9cf88c58bce4e417ae8e907732296f104a5e47
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
